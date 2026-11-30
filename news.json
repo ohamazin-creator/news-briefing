@@ -1,183 +1,267 @@
 {
- "updatedAt": "2026-11-29T01:55:39.449Z",
+ "updatedAt": "2026-11-30T02:31:54.135Z",
  "requests": 19,
- "total": 53,
+ "total": 54,
  "sections": {
   "politics": [],
   "economy": [
    {
-    "title": "'젠슨 황 불륜 상대' 연계 중국 시설에서 엔비디아 최첨단 칩 발견",
-    "url": "https://www.ytn.co.kr/_ln/0104_202611282232070488",
+    "title": "9440억원 다 주겠다는데…노소영은 왜 최태원의 제안을 거부했나",
+    "url": "https://weekly.chosun.com/news/articleView.html?idxno=60223",
+    "src": "주간조선",
+    "time": "2026-11-29T14:31:00Z"
+   },
+   {
+    "title": "40대는 후드티에 아이폰도 금지?…'영포티 금지 목록' 확산 논란",
+    "url": "https://weekly.chosun.com/news/articleView.html?idxno=60222",
+    "src": "주간조선",
+    "time": "2026-11-29T13:50:00Z"
+   },
+   {
+    "title": "이 대통령 “핵심지 집값 수십억씩 떨어져…폭락 대비 공공 매입 검토”",
+    "url": "https://www.hani.co.kr/arti/politics/bluehouse/1289660.html",
+    "src": "한겨레",
+    "time": "2026-11-29T13:26:00Z"
+   },
+   {
+    "title": "미 언론 \"관세, 경제적 자해\"...중국, 무역 전쟁 재개?",
+    "url": "https://www.ytn.co.kr/_ln/0104_202611292223266389",
     "src": "YTN",
-    "time": "2026-11-28T13:32:00Z"
+    "time": "2026-11-29T13:23:00Z"
    },
    {
-    "title": "[단독] 이해욱 회장, 갑질논란 침묵...DL \"주주가치 제고 노력\" 해명",
-    "url": "https://www.ytn.co.kr/_ln/0103_202611282213104543",
+    "title": "젠슨 황 청문회 '생중계'...두둔한 트럼프도 '정조준'",
+    "url": "https://www.ytn.co.kr/_ln/0104_202611292210582664",
     "src": "YTN",
-    "time": "2026-11-28T13:13:00Z"
+    "time": "2026-11-29T13:10:00Z"
    },
    {
-    "title": "대마도 배편까지 동낸 ‘반값 마운자로’…한·일 약값 차이의 비밀",
-    "url": "https://www.hani.co.kr/arti/society/health/1289515.html",
-    "src": "한겨레",
-    "time": "2026-11-28T12:54:00Z"
-   },
-   {
-    "title": "금요일 밤 10시 “회의하자”…‘운전기사 갑질’ DL그룹 이해욱 회장 또 논란",
-    "url": "https://www.hani.co.kr/arti/society/society_general/1289532.html",
-    "src": "한겨레",
-    "time": "2026-11-28T12:51:00Z"
-   },
-   {
-    "title": "주유소 기름값 28주 연속 내리막…이번 주말 가득 채워볼까?",
-    "url": "https://www.hani.co.kr/arti/economy/economy_general/1289536.html",
-    "src": "한겨레",
-    "time": "2026-11-28T12:51:00Z"
+    "title": "내 노후자금 어쩌나…\"국민연금, 석 달 만에 202조 날아갔다\"",
+    "url": "https://www.hankyung.com/article/2026112974877",
+    "src": "한국경제",
+    "time": "2026-11-29T12:37:20Z"
    },
    {
     "title": "KBS 뉴스",
-    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725198",
+    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725457",
     "src": "KBS 뉴스",
-    "time": "2026-11-28T12:07:00Z"
+    "time": "2026-11-29T12:21:00Z"
    },
    {
-    "title": "[자치행정] 포항시의회, 포스코 임단협 타결 환영",
-    "url": "https://www.callnews.co.kr/news/articleView.html?idxno=63831",
-    "src": "콜뉴스24",
-    "time": "2026-11-28T11:59:35Z"
+    "title": "‘스시자로’ 원정대 탓…일본 당뇨병 환자는 “제때 처방 못 받아”",
+    "url": "https://www.khan.co.kr/article/202611292043005",
+    "src": "경향신문",
+    "time": "2026-11-29T11:43:00Z"
    },
    {
-    "title": "[단독] MBK, 비대위 동의 없이 피해자 발언 담은 보도자료 배포…인용 내용도 도마",
-    "url": "https://m.hinews.co.kr/view.php?ud=202611282022101840cd8b879b3c_48",
-    "src": "하이뉴스",
-    "time": "2026-11-28T11:42:07Z"
-   },
-   {
-    "title": "포스코 임단협 최종 타결…5개월 진통 마무리",
-    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447060",
-    "src": "연합인포맥스",
-    "time": "2026-11-28T11:32:48Z"
+    "title": "젠슨 황 부른 미 의회, 블랙웰 밀반입·정경유착 캔다",
+    "url": "https://www.khan.co.kr/article/202611292042005",
+    "src": "경향신문",
+    "time": "2026-11-29T11:42:00Z"
    }
   ],
   "society": [
    {
-    "title": "이제 앞치마는 기본...교사 임용고시도 'AI 커닝' 감독 강화",
-    "url": "https://www.ytn.co.kr/_ln/0103_202611282227476988",
+    "title": "'스토킹' 남경필 아들 구속...약물 의혹도 수사하나",
+    "url": "https://www.ytn.co.kr/_ln/0103_202611292201148659",
     "src": "YTN",
-    "time": "2026-11-28T13:27:00Z"
+    "time": "2026-11-29T13:01:00Z"
    },
    {
-    "title": "제주·전남광주 강풍 피해 잇따라…제주 항공편 34편 결항",
-    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766250",
-    "src": "국제뉴스",
-    "time": "2026-11-28T13:02:20Z"
+    "title": "[단독] 한준호 행안장관 후보자, 총선 직전 가족까지 지역구 전입…21일 만에 주소지 원상복귀",
+    "url": "https://www.fnnews.com/news/202611291119096756",
+    "src": "파이낸셜뉴스",
+    "time": "2026-11-29T12:43:32Z"
    },
    {
-    "title": "김용준 전 헌법재판소장 별세… 장애 가진 첫 대법관",
-    "url": "https://www.hankookilbo.com/news/article/A2026112821380000647",
-    "src": "한국일보",
-    "time": "2026-11-28T12:59:00Z"
-   },
-   {
-    "title": "심장 멈춘 6개월 영아…병원 16곳 ‘전화 뺑뺑이’ 끝에 목포서 ‘제주 헬기’ 탔다",
-    "url": "https://www.hani.co.kr/arti/society/society_general/1289535.html",
+    "title": "남경필 장남 구속…전 연인 ‘폭행·스토킹·영상 유포’ 협박 혐의",
+    "url": "https://www.hani.co.kr/arti/area/capital/1289636.html",
     "src": "한겨레",
-    "time": "2026-11-28T12:51:00Z"
+    "time": "2026-11-29T12:24:00Z"
    },
    {
-    "title": "토요일 포근, 일요일 반짝 추위…초겨울 날씨, 슈퍼 엘니뇨 ‘롤코’ 탔다",
-    "url": "https://www.hani.co.kr/arti/science/science_general/1289537.html",
-    "src": "한겨레",
-    "time": "2026-11-28T12:50:00Z"
+    "title": "이 대통령, 이종석·정동영 교체에 “동맹성·자주성 다 중요, 양립 가능”",
+    "url": "https://www.khan.co.kr/article/202611292108005",
+    "src": "경향신문",
+    "time": "2026-11-29T12:08:00Z"
    },
    {
-    "title": "이 대통령, 주문진시장 깜짝 방문…온누리상품권으로 노가리·오징어 구입",
-    "url": "https://www.hani.co.kr/arti/society/environment/1289541.html",
-    "src": "한겨레",
-    "time": "2026-11-28T12:50:00Z"
+    "title": "‘2037년 65세 정년연장’ 연내 입법, 정부·여당 의지에 달렸다",
+    "url": "https://www.khan.co.kr/article/202611292056005",
+    "src": "경향신문",
+    "time": "2026-11-29T11:56:00Z"
    },
    {
-    "title": "강금실 “중국 특별고문, 박근혜 정부 때 무보수 명예직”…‘친중’ 논란 반박",
-    "url": "https://www.hani.co.kr/arti/politics/diplomacy/1289542.html",
-    "src": "한겨레",
-    "time": "2026-11-28T12:50:00Z"
+    "title": "고교 기말고사 일정 늘리고 금속탐지기까지…AI 대응 ‘제각각’",
+    "url": "https://www.khan.co.kr/article/202611292053005",
+    "src": "경향신문",
+    "time": "2026-11-29T11:53:00Z"
    },
    {
-    "title": "이 대통령, 성형외과 후기 조작 사건에 “국민 속여 돈 버는 범죄, 엄정 대응”",
-    "url": "https://www.hani.co.kr/arti/society/environment/1289538.html",
-    "src": "한겨레",
-    "time": "2026-11-28T12:50:00Z"
+    "title": "EBS 이사회, 사장 최종후보 선출 못했다",
+    "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=338804",
+    "src": "미디어오늘",
+    "time": "2026-11-29T11:36:46Z"
    }
   ],
   "world": [
    {
-    "title": "고물가에 체류비 눈덩이…뉴욕 강풍탓 발묶인 거리악단에 일어난 기적",
-    "url": "https://www.mk.co.kr/news/world/12220780",
+    "title": "중립국 스위스, 무기수출 규제 완화 전망…국민투표 찬성 우세",
+    "url": "https://biz.chosun.com/international/international_general/2026/11/29/TKDZOLO2IZFRFL2G4MJE3QFPSM/",
+    "src": "Chosunbiz",
+    "time": "2026-11-29T14:18:00Z"
+   },
+   {
+    "title": "민주콩고 에볼라 사망자 6천명 넘어…방역, 확산 속도 못따라가",
+    "url": "https://www.yna.co.kr/view/AKR20261129057500079",
+    "src": "연합뉴스",
+    "time": "2026-11-29T14:16:05Z"
+   },
+   {
+    "title": "네타냐후·아이젠코트, '총리직 윤번제' 놓고 거국연정 담판…\"입장차 보여\"",
+    "url": "https://biz.chosun.com/international/international_general/2026/11/29/QWYQUGTY5ZCB3JQVLLZUFNISVQ/",
+    "src": "Chosunbiz",
+    "time": "2026-11-29T13:17:00Z"
+   },
+   {
+    "title": "네타냐후·아이젠코트, '총리 윤번제' 놓고 거국연정 담판(종합)",
+    "url": "https://www.yna.co.kr/view/AKR20261129048651079",
+    "src": "연합뉴스",
+    "time": "2026-11-29T12:49:11Z"
+   },
+   {
+    "title": "“셋째 출산부터 8000만원 주자”…‘출산 비용 무상화’ 추진 日여당",
+    "url": "https://www.munhwa.com/article/11634915",
+    "src": "문화일보",
+    "time": "2026-11-29T12:37:23Z"
+   },
+   {
+    "title": "“한 가구에 한 마리, 대형견은 금물”…‘반려견 제한’ 中 베이징, 왜?",
+    "url": "https://www.mk.co.kr/news/world/12221218",
     "src": "매일경제",
-    "time": "2026-11-28T13:02:09Z"
+    "time": "2026-11-29T11:54:08Z"
    },
    {
-    "title": "트럼프, 이라크 정부의 석유·무기 통제 강화 지지…친이란 세력 압박",
-    "url": "https://www.khan.co.kr/article/202611282133001",
-    "src": "경향신문",
-    "time": "2026-11-28T12:33:00Z"
-   },
-   {
-    "title": "젤렌스키, 리비아 러 선박 공격 사전 조율 부재 인정",
-    "url": "https://www.newscj.com/news/articleView.html?idxno=3452936",
-    "src": "천지일보",
-    "time": "2026-11-28T12:21:15Z"
-   },
-   {
-    "title": "추수감사절 기적…뉴욕 강풍탓 발묶인 거리악단에 5억원 성금",
-    "url": "https://www.yna.co.kr/view/AKR20261128051700009",
+    "title": "트럼프 사위 개발사업에 성난 알바니아…수만명 총리퇴진 시위",
+    "url": "https://www.yna.co.kr/view/AKR20261129054200009",
     "src": "연합뉴스",
-    "time": "2026-11-28T12:08:19Z"
+    "time": "2026-11-29T11:00:33Z"
    },
    {
-    "title": "젤렌스키 \"리비아 연안서 러시아 군함 공격, 유럽국과 조율 안해\"",
-    "url": "https://imnews.imbc.com/news/2026/world/article/6869332_36925.html",
-    "src": "MBC 뉴스",
-    "time": "2026-11-28T10:04:40Z"
+    "title": "이란은 미국의 지상 공격에 대비해 국경 방어를 강화하고 있다.",
+    "url": "https://www.vietnam.vn/ko/iran-tang-cuong-bao-ve-bien-gioi-de-phong-my-tan-cong-tren-bo",
+    "src": "Vietnam.vn",
+    "time": "2026-11-29T10:44:15Z"
    },
    {
-    "title": "젤렌스키 \"리비아 연안 러 선박 공격, 유럽국과 조율 안해\"",
-    "url": "https://www.yna.co.kr/view/AKR20261128047300109",
-    "src": "연합뉴스",
-    "time": "2026-11-28T09:52:31Z"
-   },
-   {
-    "title": "북 북창 공군기지 노후 전투기 포착...\"3년 만에 운영재개\"",
-    "url": "https://www.ytn.co.kr/_ln/0104_202611281752331369",
-    "src": "YTN",
-    "time": "2026-11-28T08:52:00Z"
-   },
-   {
-    "title": "北 북창 공군기지 노후 전투기 포착… 3년 만에 보수 끝 운영재개 정황",
-    "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2316856",
-    "src": "대전일보",
-    "time": "2026-11-28T08:50:00Z"
-   },
-   {
-    "title": "우크라에 또 당할라…리비아 가던 러시아 軍수송선 급선회",
-    "url": "https://www.yna.co.kr/view/AKR20261128041900009",
-    "src": "연합뉴스",
-    "time": "2026-11-28T08:27:19Z"
+    "title": "[도청도설] 북미대화 안 끝났나",
+    "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261130.22022009202",
+    "src": "국제신문",
+    "time": "2026-11-29T10:00:00Z"
    }
   ],
   "tech": [
    {
-    "title": "캐시 우드가 240만불 점친 비트코인 6만불도 붕괴…12월이 더 불안한 이유는[크립토360]",
-    "url": "https://biz.heraldcorp.com/article/10952618",
-    "src": "헤럴드경제",
-    "time": "2026-11-28T13:17:02Z"
+    "title": "“中스파이 아니라며”…앨리스 황 데이터센터서 ‘젠슨황 비밀병기’ 발견",
+    "url": "https://www.mk.co.kr/news/world/12221217",
+    "src": "매일경제",
+    "time": "2026-11-29T11:51:27Z"
    },
    {
-    "title": "저스틴 선, 트럼프 일가 암호화폐 사업에 사기 의혹 제기… WLFI 53% 폭락",
-    "url": "https://www.newscj.com/news/articleView.html?idxno=3452911",
-    "src": "천지일보",
-    "time": "2026-11-28T09:25:33Z"
+    "title": "XRP레저 활동 급랭⋯ 일일 결제 68% 급감",
+    "url": "https://www.blockmedia.co.kr/archives/1171904",
+    "src": "블록미디어",
+    "time": "2026-11-29T11:45:52Z"
+   },
+   {
+    "title": "\"AI가 비트코인 무력화 할 수학 난제 해결 루머\" ⋯ 갤럭시 “근거 없는 추측”",
+    "url": "https://www.blockmedia.co.kr/archives/1171894",
+    "src": "블록미디어",
+    "time": "2026-11-29T10:43:04Z"
+   },
+   {
+    "title": "항공정비, 무인기 사업…부산 미래 먹거리로(종합)",
+    "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261130.22003009218",
+    "src": "국제신문",
+    "time": "2026-11-29T10:40:00Z"
+   },
+   {
+    "title": "미 공군 핵심 클라우드망도 뚫렸다",
+    "url": "https://www.kmib.co.kr/article/20261129501420",
+    "src": "국민일보",
+    "time": "2026-11-29T09:59:10Z"
+   },
+   {
+    "title": "MIT가 ‘시험 폐지’까지 검토하는 이유 [아침햇발]",
+    "url": "https://www.hani.co.kr/arti/opinion/column/1289615.html",
+    "src": "한겨레",
+    "time": "2026-11-29T09:22:00Z"
+   },
+   {
+    "title": "비트코인, 주말 5만8000달러대로 밀려⋯WLFI 급락 등 투심 위축",
+    "url": "https://www.blockmedia.co.kr/archives/1171889",
+    "src": "블록미디어",
+    "time": "2026-11-29T09:02:13Z"
+   },
+   {
+    "title": "대만 탈원전 접은 날 … 李 \"원전 더 짓는 것 검토\"",
+    "url": "https://www.mk.co.kr/news/politics/12221188",
+    "src": "매일경제",
+    "time": "2026-11-29T09:01:03Z"
+   },
+   {
+    "title": "中이 줄인 서버 D램 물량 북미가 흡수…DDR5 출하 40% 늘린 SK하이닉스에 호재 전망",
+    "url": "https://www.ajunews.com/view/20261129152621832",
+    "src": "아주경제",
+    "time": "2026-11-29T08:00:00Z"
+   },
+   {
+    "title": "[2026 보안 이슈 결산-12] AI 전환 속 희비 엇갈린 물리보안 상장사들",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=147478",
+    "src": "보안뉴스",
+    "time": "2026-11-29T07:10:00Z"
+   },
+   {
+    "title": "북한 해커는 어떻게 길러졌나…수학 영재 뽑아 군 대학으로",
+    "url": "https://mobile.newsis.com/view/NISX20261129_0003887791",
+    "src": "뉴시스",
+    "time": "2026-11-29T08:59:20Z"
+   },
+   {
+    "title": "사흘간 먹통 된 다나와…\"해킹에 개인정보 유출\"",
+    "url": "https://www.mt.co.kr/tech/2026/11/29/2026112915294370210",
+    "src": "머니투데이",
+    "time": "2026-11-29T06:32:47Z"
+   },
+   {
+    "title": "오픈AI, GPT-6로 새 양자중력 이론 제안…상대성이론·양자역학 연결 실마리",
+    "url": "https://zdnet.co.kr/view/?no=20261128135031",
+    "src": "지디넷코리아",
+    "time": "2026-11-29T03:29:09Z"
+   },
+   {
+    "title": "지구 궤도 핵 전장 만들면…딱 한 발에 ‘위성 전멸’",
+    "url": "https://www.khan.co.kr/article/202611290800001",
+    "src": "경향신문",
+    "time": "2026-11-28T23:00:00Z"
+   },
+   {
+    "title": "4개월 전 리만 가설 해결 예언 적중?…내년 1월 22일 세계 대공황 설의 실체",
+    "url": "https://weekly.khan.co.kr/article/202611290025001",
+    "src": "주간경향",
+    "time": "2026-11-28T15:25:00Z"
+   },
+   {
+    "title": "금 찾던 남자가 주워 온 붉은 돌…정체 알고봤더니",
+    "url": "https://zdnet.co.kr/view/?no=20261128071338",
+    "src": "지디넷코리아",
+    "time": "2026-11-28T11:02:30Z"
+   },
+   {
+    "title": "의성 세포배양식품 상용화 도전…씨위드 2027년 말 출시 목표",
+    "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092360",
+    "src": "경북일보",
+    "time": "2026-11-28T10:19:02Z"
    },
    {
     "title": "스페이스X 우주 데이터센터 100만기 승인에 과학계 반발",
@@ -186,94 +270,10 @@
     "time": "2026-11-28T08:09:45Z"
    },
    {
-    "title": "AI가 암호 난제 풀고도 숨기고 있나…\"수개월 내 은행·정부 보안 위협\"",
-    "url": "https://mobile.newsis.com/view/NISX20261128_0003887143",
-    "src": "뉴시스",
-    "time": "2026-11-28T06:00:42Z"
-   },
-   {
-    "title": "[르포] 2600만원 車도 도심 자율주행은 기본… '더 똑똑한 전기차' 격전장 된 광저우",
-    "url": "https://biz.chosun.com/industry/car/2026/11/28/LTJWOAD54FFHJDTTDIVLR6K3TE/",
-    "src": "Chosunbiz",
-    "time": "2026-11-28T04:44:00Z"
-   },
-   {
-    "title": "李 \"거대한 전환점\"‥아시아 최대 AI 데이터센터 동해서 첫 착공",
-    "url": "https://imnews.imbc.com/news/2026/politics/article/6869290_36911.html",
-    "src": "MBC 뉴스",
-    "time": "2026-11-28T04:23:27Z"
-   },
-   {
-    "title": "오픈AI, 애플에 맞소송…\"협력업체 압박해 AI 기기 생산 방해\"",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217889",
-    "src": "AI타임스",
-    "time": "2026-11-28T03:02:54Z"
-   },
-   {
-    "title": "[김대호 인물] 엔비디아 공매도 ...마이클 버리",
-    "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611260824255288906806b77b_1",
-    "src": "글로벌이코노믹",
-    "time": "2026-11-28T02:30:28Z"
-   },
-   {
-    "title": "“대다수에 공부의 종말 올 겁니다”…25년 일한 빅테크 떠난 AI 과학자",
-    "url": "https://www.hani.co.kr/arti/culture/book/1289514.html",
-    "src": "한겨레",
-    "time": "2026-11-28T02:21:00Z"
-   },
-   {
-    "title": "“스미마셍, 엔화가 없는데요”…일본 라멘집서 원화코인 쓸 날 올까",
-    "url": "https://www.mk.co.kr/news/economy/12220665",
-    "src": "매일경제",
-    "time": "2026-11-28T01:31:16Z"
-   },
-   {
     "title": "나 지금 날고 있어~ 꽃줄기 붙든 꼬마 카멜레온 ‘찰나의 비행’",
     "url": "https://www.hani.co.kr/arti/science/science_general/1289527.html",
     "src": "한겨레",
     "time": "2026-11-28T07:55:00Z"
-   },
-   {
-    "title": "\"운동 순서만 바꿔도 혈당 잡는다\"…당뇨 환자에게 유리한 순서는",
-    "url": "https://zdnet.co.kr/view/?no=20261127172324",
-    "src": "지디넷코리아",
-    "time": "2026-11-28T02:51:55Z"
-   },
-   {
-    "title": "“사망 앞당긴 데이터센터 대기오염…거리 예외 없이 한해 650명 추산”",
-    "url": "https://www.hani.co.kr/arti/science/science_general/1289461.html",
-    "src": "한겨레",
-    "time": "2026-11-27T07:54:00Z"
-   },
-   {
-    "title": "구글도 AI 수학 연구 경쟁 가세…소인수분해 34년 기록 경신 주장",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217867",
-    "src": "AI타임스",
-    "time": "2026-11-27T06:20:00Z"
-   },
-   {
-    "title": "'GPT-6.2 아스트라', 218년 된 스케치북 작가 22분 만에 찾아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217862",
-    "src": "AI타임스",
-    "time": "2026-11-27T04:55:42Z"
-   },
-   {
-    "title": "글자라는 우주를 탐험하며 세계를 읽다 [.txt]",
-    "url": "https://www.hani.co.kr/arti/culture/book/1289365.html",
-    "src": "한겨레",
-    "time": "2026-11-27T04:26:00Z"
-   },
-   {
-    "title": "'GPT-6 아스트라'로 양자 중력 이론 제안…'클로드'로 반박도 등장",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=217864",
-    "src": "AI타임스",
-    "time": "2026-11-27T03:46:34Z"
-   },
-   {
-    "title": "식물은 왜 복잡한 잎보다 단순한 잎을 만들까?",
-    "url": "https://www.hani.co.kr/arti/science/science_general/1289409.html",
-    "src": "한겨레",
-    "time": "2026-11-27T02:57:00Z"
    }
   ],
   "edu": [],
@@ -285,58 +285,64 @@
   "medical": [],
   "health": [
    {
-    "title": "갑자기 먹먹해진 한쪽 귀…‘쉬면 낫겠지’ 기다리다 청력 잃을 수도",
-    "url": "https://m.segye.com/view/20261127507311",
-    "src": "세계일보",
-    "time": "2026-11-28T13:00:00Z"
+    "title": "2형 당뇨 있으면 알츠하이머 위험 53% 높다…2,700만 명 자료 분석",
+    "url": "http://www.seattlekdaily.com/news/articleView.html?idxno=23588",
+    "src": "시애틀코리안데일리",
+    "time": "2026-11-29T14:15:50Z"
    },
    {
-    "title": "밖에선 참는데 아이 앞에선 '욱'…ADHD 부모의 감정 조절법",
-    "url": "https://nwww.newsis.com/view/NISX20261128_0003887066",
-    "src": "뉴시스",
-    "time": "2026-11-28T12:36:00Z"
-   },
-   {
-    "title": "“두부까지 끊었는데…” 통풍 식단에서 콩보다 먼저 살펴볼 것",
-    "url": "https://www.news-wa.com/article/life/health/2026/11/27/20261127500026",
-    "src": "뉴스와",
-    "time": "2026-11-28T11:40:00Z"
-   },
-   {
-    "title": "22세 여성이 피부 미백을 위해 글루타티온을 자가 투여한 후 패혈성 쇼크를 일으켰다.",
-    "url": "https://www.vietnam.vn/ko/tu-truyen-glutathion-lam-trang-da-co-gai-22-tuoi-bi-soc-nhiem-khuan",
+    "title": "의사들이 다발성 장기부전으로 고통받는 젊은 어머니의 생명을 구했습니다.",
+    "url": "https://www.vietnam.vn/ko/bac-si-gianh-lai-su-song-cho-nguoi-me-tre-suy-da-tang",
     "src": "Vietnam.vn",
-    "time": "2026-11-28T11:09:25Z"
+    "time": "2026-11-29T12:03:39Z"
    },
    {
-    "title": "달 표면에 잠깐 뜨는 X자, 분화구 벽의 빛이 만든 착시",
-    "url": "https://www.vegannews.co.kr/news/article.html?no=412751",
-    "src": "비건뉴스",
-    "time": "2026-11-28T10:34:38Z"
+    "title": "주 52시간 초과 근무자, 신경병증성 통증 비율 2배 높아",
+    "url": "https://www.khan.co.kr/article/202611292056025",
+    "src": "경향신문",
+    "time": "2026-11-29T11:56:00Z"
    },
    {
-    "title": "치매 가족의 해 질 무렵 불안, 저녁 환경부터 살펴야",
-    "url": "https://www.vegannews.co.kr/news/article.html?no=412679",
-    "src": "비건뉴스",
-    "time": "2026-11-28T08:13:47Z"
-   },
-   {
-    "title": "제2형 당뇨병 환자는 알츠하이머병 발병 위험이 더 높습니다.",
-    "url": "https://www.vietnam.vn/ko/nguy-co-mac-alzheimer-cao-hon-o-benh-nhan-tieu-duong-tuyp-2",
+    "title": "베트남에는 만성 폐쇄성 폐질환(COPD) 환자가 220만 명에 달하며, 예방 노력을 강화해야 합니다.",
+    "url": "https://www.vietnam.vn/ko/viet-nam-co-2-2-trieu-nguoi-mac-copd-can-tang-cuong-du-phong",
     "src": "Vietnam.vn",
-    "time": "2026-11-28T07:56:42Z"
+    "time": "2026-11-29T11:49:36Z"
    },
    {
-    "title": "양치할 때 ‘이것’ 쓰는 고령자, 사망 위험 23% 낮았다",
-    "url": "https://news.hidoc.co.kr/news/articleView.html?idxno=70683",
-    "src": "하이닥",
-    "time": "2026-11-28T07:30:00Z"
+    "title": "인플루엔자 A 감염 후 양측 안면 마비가 발생한 남성 환자에게서 희귀 질환인 길랭-바레 증후군이 의심된다.",
+    "url": "https://www.vietnam.vn/ko/nguoi-dan-ong-liet-mat-hai-ben-sau-cum-a-nghi-mac-guillain-barre-hiem-gap",
+    "src": "Vietnam.vn",
+    "time": "2026-11-29T11:31:36Z"
    },
    {
-    "title": "굳이 독사를 밟아본 남자…수만 번 밟다 방울뱀에 물리고, 결국 상까지 받았다",
-    "url": "https://biz.heraldcorp.com/article/10948896",
-    "src": "헤럴드경제",
-    "time": "2026-11-28T06:10:00Z"
+    "title": "그들은 악천후를 극복하고 심정지 환자를 토추 섬에서 본토로 90분 동안 이송하여 적시에 치료받을 수 있도록 했습니다.",
+    "url": "https://www.vietnam.vn/ko/vuot-thoi-tiet-kho-khan-dua-benh-nhan-ngung-tim-90-phut-tu-dao-tho-chu-ve-dat-lien-dieu-tri-kip-thoi",
+    "src": "Vietnam.vn",
+    "time": "2026-11-29T10:09:26Z"
+   },
+   {
+    "title": "호주 연구진은 제2형 당뇨병 환자들이 알츠하이머병에 걸릴 위험이 더 높다는 사실을 발견했습니다.",
+    "url": "https://www.vietnam.vn/ko/australia-phat-hien-benh-nhan-tieu-duong-type-2-co-nguy-co-mac-alzheimer-cao",
+    "src": "Vietnam.vn",
+    "time": "2026-11-29T09:21:00Z"
+   },
+   {
+    "title": "[신간] ‘보건의료 연구와 비판실재론’",
+    "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241319",
+    "src": "의사신문",
+    "time": "2026-11-29T09:06:34Z"
+   },
+   {
+    "title": "비타민 D3 수치 해석의 함정, '채혈 시기'가 결과 왜곡한다",
+    "url": "https://www.medicaldaily.co.kr/post/125347",
+    "src": "의약일보",
+    "time": "2026-11-29T08:54:22Z"
+   },
+   {
+    "title": "일단 증상이 나타나면 치료가 불가능합니다.",
+    "url": "https://www.vietnam.vn/ko/can-benh-khong-the-cuu-chua-khi-da-phat-trieu-chung",
+    "src": "Vietnam.vn",
+    "time": "2026-11-29T08:48:56Z"
    }
   ],
   "ai": [],
