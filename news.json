@@ -1,297 +1,237 @@
 {
- "updatedAt": "2026-12-22T02:35:48.002Z",
+ "updatedAt": "2026-12-23T01:08:29.533Z",
  "requests": 19,
- "total": 55,
+ "total": 47,
  "sections": {
   "politics": [],
   "economy": [
    {
-    "title": "수도권 이주 청년 취업률 62%…지방 남은 청년의 ‘2배’ 육박",
-    "url": "https://www.khan.co.kr/article/202612212110005",
-    "src": "경향신문",
-    "time": "2026-12-21T12:10:00Z"
+    "title": "KBS 뉴스",
+    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745758",
+    "src": "KBS 뉴스",
+    "time": "2026-12-22T12:52:00Z"
    },
    {
-    "title": "[속보]김태호 “장동혁 지도부 총사퇴하면 의원직 내려놓겠다”",
-    "url": "https://www.munhwa.com/article/11640315",
-    "src": "문화일보",
-    "time": "2026-12-21T11:40:48Z"
+    "title": "트럼프 서명만 남은 ‘반도체 통제법’…미중 무역휴전 흔들리나",
+    "url": "https://www.hani.co.kr/arti/international/china/1293217.html",
+    "src": "한겨레",
+    "time": "2026-12-22T11:19:00Z"
    },
    {
-    "title": "대마도 틀어막자 한국인들 “그렇다면 후쿠오카로”…스시자로 열풍 ‘여전’",
-    "url": "https://www.mk.co.kr/news/it/12239628",
-    "src": "매일경제",
-    "time": "2026-12-21T10:16:48Z"
+    "title": "금융위원회",
+    "url": "https://www.fsc.go.kr/po010101/88450?srchCtgry=1&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+    "src": "금융위원회",
+    "time": "2026-12-22T10:59:59Z"
    },
    {
-    "title": "靑 '해커 무력화 협의체' 발족…AI발 해킹 위협에 범정부 대응",
-    "url": "https://www.yna.co.kr/view/AKR20261221158500001",
-    "src": "연합뉴스",
-    "time": "2026-12-21T10:15:00Z"
-   },
-   {
-    "title": "네이버페이 머니스토리",
-    "url": "https://story.pay.naver.com/content/4277_39_C9",
-    "src": "네이버페이 머니스토리",
-    "time": "2026-12-21T09:51:34Z"
-   },
-   {
-    "title": "1기 신도시 내년 특별정비구역 물량 9.9만 가구로 확대",
-    "url": "https://imnews.imbc.com/news/2026/econo/article/10002137_36932.html",
-    "src": "MBC 뉴스",
-    "time": "2026-12-21T09:37:57Z"
-   },
-   {
-    "title": "회삿돈으로 해외 '황제 사택'...2.8조 원 역외탈세 혐의 조사",
-    "url": "https://www.ytn.co.kr/_ln/0102_202612211825259100",
-    "src": "YTN",
-    "time": "2026-12-21T09:25:00Z"
-   },
-   {
-    "title": "JW중외제약, 당뇨병 복합제 엠파가드 정식 출시",
-    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551824",
-    "src": "약사공론",
-    "time": "2026-12-21T09:20:00Z"
-   },
-   {
-    "title": "[외환-마감] 코스피 상승·네고에 외인 선물 '팔자'…1,330원 초반대로",
-    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450664",
+    "title": "SK이노·SKIET 합병안 이사회 통과…내년 2월1일 합병 예정",
+    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450891",
     "src": "연합인포맥스",
-    "time": "2026-12-21T09:13:35Z"
-   },
-   {
-    "title": "건설기업노조, DL이앤씨 노동청 고발…\"야간 12시간·7일 연속 근무\"",
-    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450662",
-    "src": "연합인포맥스",
-    "time": "2026-12-21T09:10:38Z"
+    "time": "2026-12-22T10:33:24Z"
    }
   ],
   "society": [
    {
-    "title": "최민희 ‘당원권 2년 정지’ 확정…정청래 “권력횡포”, 친청계도 반발",
-    "url": "https://www.hani.co.kr/arti/politics/politics_general/1293041.html",
+    "title": "헌법이 정지한 대법원장 직무, 헌재가 되돌릴 수 있나…효력정지·재판관 기피 ‘높은 문턱’",
+    "url": "https://www.khan.co.kr/article/202612221705001",
+    "src": "경향신문",
+    "time": "2026-12-22T12:08:00Z"
+   },
+   {
+    "title": "사찰 함께 찾은 정청래·최민희 “마음을 다잡고 왔다”",
+    "url": "https://www.hani.co.kr/arti/politics/politics_general/1293228.html",
     "src": "한겨레",
-    "time": "2026-12-21T13:10:00Z"
+    "time": "2026-12-22T11:19:00Z"
    },
    {
-    "title": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
-    "url": "https://www.hani.co.kr/arti/society/society_general/1293043.html",
+    "title": "“성심당 시루케이크 먹고싶다” 70대 엄마가 새벽부터 만든 시루떡 케이크에 눈물",
+    "url": "https://www.munhwa.com/article/11640586",
+    "src": "문화일보",
+    "time": "2026-12-22T11:10:17Z"
+   },
+   {
+    "title": "‘캄보디아 마약왕’도 붙잡혔다…해외도피사범 46명 국내송환(종합)",
+    "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22008007562",
+    "src": "국제신문",
+    "time": "2026-12-22T10:39:00Z"
+   },
+   {
+    "title": "“탄핵 철회” 말 나오자 “그만하라” 제지…여론 싸늘한데 손발 안 맞는 민주당",
+    "url": "https://www.hani.co.kr/arti/politics/politics_general/1293232.html",
     "src": "한겨레",
-    "time": "2026-12-21T13:10:00Z"
-   },
-   {
-    "title": "KBS 뉴스",
-    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744550",
-    "src": "KBS 뉴스",
-    "time": "2026-12-21T12:26:00Z"
-   },
-   {
-    "title": "‘검은 넥타이’ 법관 대표들 “대법원장 탄핵소추 유감”…3주 만에 또 입장문",
-    "url": "https://www.hani.co.kr/arti/society/society_general/1292976.html",
-    "src": "한겨레",
-    "time": "2026-12-21T11:09:00Z"
-   },
-   {
-    "title": "은박 담요 덮고 기말 과제하며…중앙대 학생총회 1500명 넘겨",
-    "url": "https://www.hani.co.kr/arti/society/society_general/1293039.html",
-    "src": "한겨레",
-    "time": "2026-12-21T11:02:00Z"
-   },
-   {
-    "title": "“엘니뇨가 우리나라 겨울철 눈·비 늘려…2000년 이후 더 뚜렷”",
-    "url": "https://www.hani.co.kr/arti/science/science_general/1292959.html",
-    "src": "한겨레",
-    "time": "2026-12-21T10:36:00Z"
-   },
-   {
-    "title": "국힘 \"내일 모든 법안 필리버스터\"‥비공개 의총서 쇄신 요구도",
-    "url": "https://imnews.imbc.com/news/2026/politics/article/10002141_36911.html",
-    "src": "MBC 뉴스",
-    "time": "2026-12-21T10:12:42Z"
-   },
-   {
-    "title": "한동훈 폭행 사건에 우재준 \"엄정수사 요청 언론플레이만…경찰, 너무 李 정부에 줄 서지 말라\"",
-    "url": "https://www.imaeil.com/page/view/2026122118092453508",
-    "src": "매일신문",
-    "time": "2026-12-21T09:54:51Z"
+    "time": "2026-12-22T10:34:00Z"
    }
   ],
   "world": [
    {
-    "title": "생방송 중 기자 휴대전화 낚아챈 도둑…본인 얼굴 뉴스에 생중계했다",
-    "url": "https://www.etnews.com/20261221000341",
-    "src": "전자신문",
-    "time": "2026-12-21T13:30:00Z"
+    "title": "이란 안보 수장, 이란군 피살에 \"고통스러운 보복 기다릴 것\"",
+    "url": "https://kbthink.com/news-list/view.html?newsId=20261222220736074",
+    "src": "KB Think",
+    "time": "2026-12-22T13:07:35Z"
    },
    {
-    "title": "EU, 세르비아 폭약 공장 폭발 사건 현장 조사 위해 검사·전문가 급파… 미·영도 수사 지원키로",
-    "url": "https://www.newspim.com/news/view/20261221001208",
+    "title": "트럼프가 끝장낸 ‘아메리칸드림’… 美 이민 72년 만에 ‘마이너스’ [글로벌 인사이트]",
+    "url": "https://www.seoul.co.kr/news/international/insight-global/2026/12/23/20261223016001",
+    "src": "서울신문",
+    "time": "2026-12-22T13:07:29Z"
+   },
+   {
+    "title": "하늘길 막히고 도로도 마비…美 겨울 폭풍에 성탄절 비상",
+    "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290305.html",
+    "src": "TV조선뉴스",
+    "time": "2026-12-22T12:46:17Z"
+   },
+   {
+    "title": "유엔 65년 만에 '임시 사무총장' 체제… 안보리 상임이사국, 차기 총장 합의 무산",
+    "url": "https://www.newspim.com/news/view/20261222001169",
     "src": "뉴스핌",
-    "time": "2026-12-21T12:10:00Z"
+    "time": "2026-12-22T12:26:00Z"
    },
    {
-    "title": "[이슈&논란] 中 구이저우 상공 정체불명 단발 스텔스기…LDMF 실기냐 '중국판 F-35B'냐",
-    "url": "https://newsspace.kr/news/article.html?no=17608",
-    "src": "뉴스스페이스",
-    "time": "2026-12-21T11:18:12Z"
+    "title": "네타냐후 “독자적 대이란 공격 준비했는데 새 정부가 취소”",
+    "url": "https://www.khan.co.kr/article/202612222029005",
+    "src": "경향신문",
+    "time": "2026-12-22T11:29:00Z"
    },
    {
-    "title": "에콰도르, 엘니뇨 폭우 피해 급증…사망자 19명",
-    "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097780",
-    "src": "신아일보",
-    "time": "2026-12-21T10:36:18Z"
+    "title": "트럼프, 쿠바 정권도 무너뜨리려 하나",
+    "url": "https://www.khan.co.kr/article/202612222028005",
+    "src": "경향신문",
+    "time": "2026-12-22T11:28:00Z"
    },
    {
-    "title": "우크라軍 집요한 크림대교 공격… \"철도 구간·아치 구조물 20차례 이상 타격, 교통 완전 중단\"",
-    "url": "https://www.newspim.com/news/view/20261221001192",
-    "src": "뉴스핌",
-    "time": "2026-12-21T10:22:00Z"
-   },
-   {
-    "title": "[포착] 중국 하늘에 또 정체불명 전투기…美 F-35B처럼 수직 착륙까지?",
-    "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261221601019",
-    "src": "나우뉴스",
-    "time": "2026-12-21T10:00:00Z"
-   },
-   {
-    "title": "사우디 자잔 항만 부두 피격…근로자 1명 사망·2명 부상",
-    "url": "https://www.yna.co.kr/view/AKR20261221154700079",
+    "title": "크렘린궁 \"우크라 크림대교 공격에도 성탄·새해 휴전 그대로\"",
+    "url": "https://www.yna.co.kr/view/AKR20261222180700108",
     "src": "연합뉴스",
-    "time": "2026-12-21T09:15:12Z"
+    "time": "2026-12-22T11:02:33Z"
    },
    {
-    "title": "연합뉴스 한민족센터",
-    "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1457413",
-    "src": "연합뉴스 한민족센터",
-    "time": "2026-12-21T08:29:05Z"
+    "title": "미 차기 법사위원장, 트럼프에 \"소유 리조트의 G20 주최 영수증 모두 내놔야\"",
+    "url": "https://mobile.newsis.com/view/NISX20261222_0003920087",
+    "src": "뉴시스",
+    "time": "2026-12-22T10:49:44Z"
    },
    {
-    "title": "인도 18세 미만 SNS 철퇴…구글·메타 비상 걸렸다",
-    "url": "https://www.hankyung.com/article/2026122134167",
+    "title": "젤렌스키 \"자체 개발 탄도미사일, 러 실전 타격 첫 성공\"",
+    "url": "https://www.fnnews.com/news/202612221943217966",
+    "src": "파이낸셜뉴스",
+    "time": "2026-12-22T10:45:07Z"
+   },
+   {
+    "title": "75일 만에 탈출…태국 무인도서 240명 인신매매 피해자 발견",
+    "url": "https://www.hankyung.com/article/2026122263757",
     "src": "한국경제",
-    "time": "2026-12-21T07:49:54Z"
-   },
-   {
-    "title": "에콰도르 '엘니뇨 폭우' 사망자 19명으로 늘어",
-    "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2322218",
-    "src": "대전일보",
-    "time": "2026-12-21T07:09:00Z"
+    "time": "2026-12-22T10:42:05Z"
    }
   ],
   "tech": [
    {
-    "title": "비트코인으로 산 커피⋯IMF는 왜 물물교환으로 봤나",
-    "url": "https://www.blockmedia.co.kr/archives/1181943",
-    "src": "블록미디어",
-    "time": "2026-12-21T13:43:36Z"
-   },
-   {
-    "title": "스트래티지 1500개·스트라이브 40개⋯비트코인 추가 매입",
-    "url": "https://www.blockmedia.co.kr/archives/1181933",
-    "src": "블록미디어",
-    "time": "2026-12-21T13:25:05Z"
-   },
-   {
-    "title": "AI 잡으려 ‘풀 수 없는 문제’ 냈더니…고려대생 120명 사용 인정",
-    "url": "https://www.mk.co.kr/news/society/12239766",
+    "title": "“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽",
+    "url": "https://www.mk.co.kr/news/world/12240736",
     "src": "매일경제",
-    "time": "2026-12-21T13:09:36Z"
+    "time": "2026-12-22T12:32:36Z"
    },
    {
-    "title": "'사토시로 지목됐던' 애덤 백 \"사토시 110만개 비트코인 옮길 것\"",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=04621526645680816&mediaCodeNo=257",
+    "title": "비트코인서 이더리움으로 자금 이동?…고래도 3504BTC 처분해 ETH 매집",
+    "url": "https://www.blockmedia.co.kr/archives/1182261",
+    "src": "블록미디어",
+    "time": "2026-12-22T11:30:06Z"
+   },
+   {
+    "title": "비트코인, 10년 만의 ‘2년 연속 하락’ 코앞… “4년 주기설도 깨졌다”",
+    "url": "https://www.blockmedia.co.kr/archives/1182237",
+    "src": "블록미디어",
+    "time": "2026-12-22T10:30:09Z"
+   },
+   {
+    "title": "[단독] 베트남 \"닌투언 2호기, 韓이 적합\" 50조 원전 수주 '9부 능선' 넘었다",
+    "url": "https://www.fnnews.com/news/202612221820546440",
+    "src": "파이낸셜뉴스",
+    "time": "2026-12-22T09:20:35Z"
+   },
+   {
+    "title": "[마켓인] 영업적자 1760억에도…토스 운영사 비바리퍼블리카, 단기등급 ‘A2+’ 상향",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=05143046645681144&mediaCodeNo=257",
     "src": "이데일리",
-    "time": "2026-12-21T13:01:02Z"
+    "time": "2026-12-22T08:48:03Z"
    },
    {
-    "title": "RLUSD 시총 4조원 넘었는데…'XRP 2달러 도달' 베팅은 고작 15%",
-    "url": "https://www.blockmedia.co.kr/archives/1181850",
-    "src": "블록미디어",
-    "time": "2026-12-21T12:30:04Z"
+    "title": "현대차 주가, 20% '불기둥'…개미 환호할 ‘아틀라스 랠리’ 올까",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=04933126645681144&mediaCodeNo=257",
+    "src": "이데일리",
+    "time": "2026-12-22T07:58:59Z"
    },
    {
-    "title": "18년간 미해독된 사토시 110만BTC⋯세일러 \"양자 대응, 신중해야\" 왜?",
-    "url": "https://www.blockmedia.co.kr/archives/1181796",
-    "src": "블록미디어",
-    "time": "2026-12-21T11:30:35Z"
+    "title": "반도체는 기본급 100%, 스마트폰·TV는 25%…삼성전자 성과급 ‘희비’",
+    "url": "https://www.mk.co.kr/news/business/12240460",
+    "src": "매일경제",
+    "time": "2026-12-22T07:40:04Z"
    },
    {
-    "title": "하이퍼리퀴드, 양자컴퓨터 대비 '이중 서명' 시험…메인넷은 그대로",
-    "url": "https://www.blockmedia.co.kr/archives/1181670",
-    "src": "블록미디어",
-    "time": "2026-12-21T10:30:09Z"
+    "title": "[기자수첩] 면접장마다 익숙한 얼굴, 끝나지 않는 ‘보안 젠가’",
+    "url": "https://www.boannews.com/news/articleView.html?idxno=148175",
+    "src": "보안뉴스",
+    "time": "2026-12-22T07:35:56Z"
    },
    {
-    "title": "‘디지털 금’이라더니…비트코인 5년 실질 수익률 마이너스",
-    "url": "https://www.decenter.kr/article/20129440",
-    "src": "www.decenter.kr",
-    "time": "2026-12-21T09:41:01Z"
-   },
-   {
-    "title": "오픈AI, 수학 7대 난제 'BSD 추측' 핵심 증명 주장...외부 기계 검증 통과",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218674",
-    "src": "AI타임스",
-    "time": "2026-12-21T09:29:30Z"
-   },
-   {
-    "title": "금요일엔 27만원, 월요일엔 31만원…현대차에 무슨 일이",
-    "url": "https://www.hankyung.com/article/2026122135571",
-    "src": "한국경제",
-    "time": "2026-12-21T08:54:36Z"
-   },
-   {
-    "title": "\"3200㎞ 거리서 찰칵\"…유로파 탐사선이 포착한 지구 [우주서 본 지구]",
-    "url": "https://zdnet.co.kr/view/?no=20261221132509",
+    "title": "역대급 실적에도 싸늘한 엔비디아의 연말",
+    "url": "https://zdnet.co.kr/view/?no=20261222153118",
     "src": "지디넷코리아",
-    "time": "2026-12-21T07:01:02Z"
+    "time": "2026-12-22T07:20:17Z"
    },
    {
-    "title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
-    "url": "https://www.khan.co.kr/article/202612211501011",
-    "src": "경향신문",
-    "time": "2026-12-21T06:01:00Z"
+    "title": "한국형 '우주택시' 뜬다···항우연 3총사의 승부수엔진부터 설계 A to Z 개발···창업 3년만의 '실전'",
+    "url": "https://www.hellodd.com/news/articleView.html?idxno=114098",
+    "src": "헬로디디",
+    "time": "2026-12-22T09:00:00Z"
    },
    {
-    "title": "Anthropic의 큰 그림 - 법으로 강제하고 암호학으로 검증하는 AI 안전장치",
-    "url": "https://news.hada.io/topic?id=39407",
-    "src": "GeekNews",
-    "time": "2026-12-21T03:45:04Z"
+    "title": "너도나도 ‘美 ESS’…상용 전고체 베일 벗는다",
+    "url": "https://zdnet.co.kr/view/?no=20261221173246",
+    "src": "지디넷코리아",
+    "time": "2026-12-22T07:12:46Z"
    },
    {
-    "title": "“이제야 안경을 쓰고” 찾아냈다…태양계의 새 주소, 울퉁불퉁 변두리",
-    "url": "https://www.hani.co.kr/arti/science/science_general/1292886.html",
-    "src": "한겨레",
-    "time": "2026-12-21T00:53:00Z"
+    "title": "입원환자 AI 모니터링 4만병상 시대…새해 1.8兆 시장 열린다",
+    "url": "https://www.etnews.com/20261222000313",
+    "src": "전자신문",
+    "time": "2026-12-22T07:00:00Z"
    },
    {
-    "title": "수학 영재가 세운 AI 스타트업 달파, 470억 투자 유치…'인간 행동 예측' 도전",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=01446486645680816&mediaCodeNo=257",
+    "title": "AI 만들면서 인류 멸종 걱정…실리콘밸리의 기묘한 연말 풍경",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=03834326645681144&mediaCodeNo=257",
     "src": "이데일리",
-    "time": "2026-12-20T23:28:28Z"
+    "time": "2026-12-22T03:36:15Z"
    },
    {
-    "title": "교육은 그대로인데, AI만 윤리적으로?",
-    "url": "https://www.hani.co.kr/arti/economy/it/1292879.html",
+    "title": "스페이스X, 스타십 1단 로켓 회수 성공…사상 첫 '더블 캐치’ 눈앞 [우주로 간다]",
+    "url": "https://zdnet.co.kr/view/?no=20261222091011",
+    "src": "지디넷코리아",
+    "time": "2026-12-22T01:15:16Z"
+   },
+   {
+    "title": "걷는 속도로 10분만 달려도…뇌 깨어나고 기분도 ‘업’",
+    "url": "https://www.hani.co.kr/arti/science/science_general/1293078.html",
     "src": "한겨레",
-    "time": "2026-12-20T22:00:00Z"
+    "time": "2026-12-22T00:53:00Z"
    },
    {
-    "title": "[속보] 한수원도 뚫렸다⋯1만7000명 개인정보 유출",
-    "url": "http://www.inews24.com/view/9990119",
-    "src": "아이뉴스24",
-    "time": "2026-12-20T11:00:15Z"
+    "title": "‘역대 최강’ 로켓 스타십, 1단 회수 성공…2단도 발사대가 품을까",
+    "url": "https://www.hani.co.kr/arti/science/technology/1293068.html",
+    "src": "한겨레",
+    "time": "2026-12-21T23:43:00Z"
    },
    {
-    "title": "“내가 왜 AI 평가를 받나”⋯알고리즘 공정성 논란",
-    "url": "https://www.kmib.co.kr/article/20261220501247",
-    "src": "국민일보",
-    "time": "2026-12-20T09:58:55Z"
+    "title": "AI 시대 ‘줄 세우기’를 다시 묻는 대학···“정해진 문제 푸는 ‘결과’보다, 좋은 질문 찾는 ‘과정’에 점수를”",
+    "url": "https://www.khan.co.kr/article/202612220500011",
+    "src": "경향신문",
+    "time": "2026-12-21T20:00:00Z"
    },
    {
-    "title": "인류를 화장실로 보내는 12헤르츠?…AI의 ‘세기적 발견’ 주장, 진짜일까",
-    "url": "https://weekly.khan.co.kr/article/202612201734001",
-    "src": "주간경향",
-    "time": "2026-12-20T08:34:00Z"
+    "title": "물리학자들, GPT-Ada의 도움으로 수십 년 묵은 난제 해결에 진전",
+    "url": "https://news.hada.io/topic?id=39444",
+    "src": "GeekNews",
+    "time": "2026-12-21T17:37:48Z"
    }
   ],
   "edu": [],
@@ -303,52 +243,64 @@
   "medical": [],
   "health": [
    {
-    "title": "날씨가 추워질 때 뇌졸중을 예방하기 위한 7가지 원칙.",
-    "url": "https://www.vietnam.vn/ko/bay-nguyen-tac-phong-ngua-dot-quy-khi-thoi-tiet-chuyen-ret",
+    "title": "당뇨병콩팥병, 한 가지 병이 아니다…서울대병원, 환자별 정밀의료 모델 제시",
+    "url": "https://www.sisa-news.com/news/article.html?no=281657",
+    "src": "시사뉴스",
+    "time": "2026-12-22T13:06:39Z"
+   },
+   {
+    "title": "동지인 12월 22일 밤, 곰자리 유성우가 절정에 달합니다. 어떻게 관측할 수 있을까요?",
+    "url": "https://www.vietnam.vn/ko/dem-dong-chi-22-12-mua-sao-bang-ursids-dat-cuc-dai-quan-sat-the-nao",
     "src": "Vietnam.vn",
-    "time": "2026-12-21T11:54:23Z"
+    "time": "2026-12-22T12:49:54Z"
    },
    {
-    "title": "뎅기열 이구아나 단백질, 사람 세포서 바이러스 증식 1만분의 1로 줄였다",
-    "url": "https://www.jemin.com/news/articleView.html?idxno=854048",
+    "title": "'노화 세포' 분비 단백질, 혈액검사로 봤더니...“중년부터 치매 위험 예측”",
+    "url": "https://www.dementianews.co.kr/news/articleView.html?idxno=11333",
+    "src": "디멘시아뉴스",
+    "time": "2026-12-22T10:54:42Z"
+   },
+   {
+    "title": "예방접종 비용을 최적화하고 아동 건강 보호의 효과를 향상시킵니다.",
+    "url": "https://www.vietnam.vn/ko/toi-uu-chi-phi-tiem-chung-nang-cao-hieu-qua-bao-ve-suc-khoe-tre-em",
+    "src": "Vietnam.vn",
+    "time": "2026-12-22T10:26:15Z"
+   },
+   {
+    "title": "[원호영 박사의 건강이야기] 독감 예방을 위한 면역 강화 보약",
+    "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=652155",
+    "src": "경남일보",
+    "time": "2026-12-22T09:46:27Z"
+   },
+   {
+    "title": "中, 우주서 ‘원격 레이저 절단’ 첫 성공",
+    "url": "https://www.segye.com/newsView/20261222516306",
+    "src": "세계일보",
+    "time": "2026-12-22T09:40:00Z"
+   },
+   {
+    "title": "메스꺼움 없이 식욕 '뚝', 체지방 '쏙'…차세대 비만치료 '천연 물질' 찾았다 [매일비타민]",
+    "url": "https://www.imaeil.com/page/view/2026122214194747097",
+    "src": "매일신문",
+    "time": "2026-12-22T09:30:00Z"
+   },
+   {
+    "title": "[건강칼럼-췌장암] 수술 후유증으로 식사 후 반복되는 설사와 체중 감소, 소화효소 부족 살펴야…대구 수성구 대구JK병원",
+    "url": "https://www.youthassembly.kr/news/1081795",
+    "src": "유스연합",
+    "time": "2026-12-22T09:14:00Z"
+   },
+   {
+    "title": "밥부터 먹었다면 혈당은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험",
+    "url": "https://www.jemin.com/news/articleView.html?idxno=854303",
     "src": "제민일보",
-    "time": "2026-12-21T10:56:21Z"
+    "time": "2026-12-22T09:09:28Z"
    },
    {
-    "title": "치매 100만 시대, '늙은이의 양지'가 있을까",
-    "url": "http://topclass.chosun.com/news/articleView.html?idxno=37222",
-    "src": "톱클래스",
-    "time": "2026-12-21T09:37:31Z"
-   },
-   {
-    "title": "겨울만 되면 무기력하고 단 음식만 당긴다면, 게으름이 아니라 '계절성 우울' 신호다",
-    "url": "https://www.jemin.com/news/articleView.html?idxno=854009",
-    "src": "제민일보",
-    "time": "2026-12-21T08:51:52Z"
-   },
-   {
-    "title": "[질병과 건강 이야기] 겨울감기 나을 틈을 줘야 한다",
-    "url": "https://www.busan.com/view/busan/view.php?code=2026122117495048047",
-    "src": "부산일보",
-    "time": "2026-12-21T08:50:18Z"
-   },
-   {
-    "title": "바이오텍, 백내장 인공수정체 2종 국내 출시…환자 선택 폭 넓혀",
-    "url": "https://www.k-health.com/news/articleView.html?idxno=102997",
-    "src": "헬스경향",
-    "time": "2026-12-21T08:45:39Z"
-   },
-   {
-    "title": "\"엄마 뱃속에서 겪은 전쟁 공포…17세 혈압에도 영향 미쳤다\"",
-    "url": "https://zdnet.co.kr/view/?no=20261221163138",
-    "src": "지디넷코리아",
-    "time": "2026-12-21T07:48:44Z"
-   },
-   {
-    "title": "피부 세포 370만 개 지도, 습진 재발 단서 찾았다",
-    "url": "https://www.careyounews.org/news/articleView.html?idxno=13116",
-    "src": "캐어유 뉴스",
-    "time": "2026-12-21T07:02:48Z"
+    "title": "다이어트엔 삶고, 근육엔 오믈렛? 더 건강한 달걀 요리는",
+    "url": "https://m.joseilbo.com/news/view.htm?newsid=582420",
+    "src": "조세일보",
+    "time": "2026-12-22T09:00:51Z"
    }
   ],
   "ai": [],
